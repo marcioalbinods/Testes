@@ -1,0 +1,12 @@
+{
+  "name": "lotofacil-intelligence",
+  "version": "1.0.0",
+  "description": "Análise estatística dos resultados históricos da Lotofácil e gerador de combinações de 15 dezenas (aplicativo web local, sem dependências).",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "python3 tests/e2e/e2e_test.py",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}

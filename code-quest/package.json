@@ -1,0 +1,12 @@
+{
+  "name": "code-quest-desafio-dos-algoritmos",
+  "version": "1.0.0",
+  "description": "CODE QUEST — Desafio dos Algoritmos: jogo educacional de programação em blocos (6º e 7º ano).",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node tests/serve.js",
+    "test": "node --test tests/engine.test.js tests/levels.test.js",
+    "test:e2e": "node tests/e2e.test.js"
+  }
+}

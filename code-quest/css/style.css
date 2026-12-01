@@ -548,7 +548,7 @@ body.reduced-motion .goal.collected .goal-art { opacity: .2; }
   .controls { grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 8px; }
   .controls .btn { font-size: 11.5px; min-height: 44px; padding: 0 4px; line-height: 1.1; }
   .controls .btn .ico { width: 1.1em; height: 1.1em; }
-  .controls .btn-run { min-height: 50px; }
+  .controls .btn-run { min-height: 50px; font-size: 17px; }
   .program-head { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 10px 12px 6px; }
   .mission-story { font-size: 13.5px; }
   .title-content { grid-template-columns: 1fr; grid-template-areas: "logo" "hero" "menu"; gap: 10px; }

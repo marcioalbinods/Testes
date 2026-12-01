@@ -27,6 +27,15 @@ escolha a branch `main` e a pasta `/ (root)` e salve. Em alguns minutos o site f
 
 ---
 
+# 🛡️ CODE QUEST — Desafio dos Algoritmos (pasta `code-quest/`)
+
+Jogo de programação em blocos para o 6º e 7º ano: 30 fases em 3 mundos (Floresta dos Algoritmos, Templo dos Códigos
+e Fortaleza Digital) com os blocos AVANÇAR, VIRAR À ESQUERDA, VIRAR À DIREITA e REPETIR, sistema de estrelas por eficiência,
+dicas progressivas e progresso salvo no navegador (com reset para outra turma). Testes automáticos validam todas as fases.
+Veja [`code-quest/README.md`](code-quest/README.md).
+
+---
+
 # 🧊 Tinkercad Master (pasta `tinkercad-master/`)
 
 Curso interativo e gamificado de modelagem 3D no Tinkercad: 100 fases em 10 módulos, do primeiro cubo ao

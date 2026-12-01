@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="CODE QUEST — Desafio dos Algoritmos: jogo educacional de programação em blocos para o 6º e 7º ano.">
+  <meta name="theme-color" content="#0b1440">
+  <title>CODE QUEST — Desafio dos Algoritmos</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- ================= TELA INICIAL ================= -->
+    <section id="screen-title" class="screen is-active" aria-label="Tela inicial">
+      <div class="title-bg" id="titleBg"></div>
+      <div class="title-content">
+        <div class="logo" role="img" aria-label="CODE QUEST — Desafio dos Algoritmos">
+          <div class="logo-shield" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path d="M32 3 L57 12 V30 C57 45 46 56 32 61 C18 56 7 45 7 30 V12Z" fill="url(#lg)" stroke="#1b2340" stroke-width="4" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ff9ff"/><stop offset="1" stop-color="#2f7df6"/></linearGradient></defs><path d="M24 22 L15 32 L24 42 M40 22 L49 32 L40 42 M35 18 L29 46" fill="none" stroke="#1b2340" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h1 class="logo-text"><span class="sr-only">CODE QUEST</span>
+            <svg viewBox="0 0 1060 190" aria-hidden="true">
+              <defs>
+                <linearGradient id="lgc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4fdff"/><stop offset=".55" stop-color="#3fe3ff"/><stop offset="1" stop-color="#1d8fe0"/></linearGradient>
+                <linearGradient id="lgq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5bf"/><stop offset=".5" stop-color="#ffd84a"/><stop offset="1" stop-color="#ff981a"/></linearGradient>
+              </defs>
+              <g font-family="'Baloo 2','Nunito',system-ui,sans-serif" font-weight="800" font-size="176" text-anchor="middle" stroke="#1b2340" stroke-width="22" stroke-linejoin="round" paint-order="stroke">
+                <text x="245" y="160" fill="#1b2340" transform="translate(0 12)">CODE</text>
+                <text x="790" y="160" fill="#1b2340" transform="translate(0 12)">QUEST</text>
+                <text x="245" y="160" fill="url(#lgc)">CODE</text>
+                <text x="790" y="160" fill="url(#lgq)">QUEST</text>
+              </g>
+            </svg></h1>
+          <div class="logo-sub">DESAFIO DOS ALGORITMOS</div>
+        </div>
+        <div class="title-hero" id="titleHero" aria-hidden="true"></div>
+        <nav class="title-menu" aria-label="Menu principal">
+          <button id="btnPlay" class="btn btn-primary btn-xl" type="button"><span class="ico" data-ico="play"></span>JOGAR</button>
+          <button id="btnContinue" class="btn btn-secondary btn-lg" type="button"><span class="ico" data-ico="continue"></span><span>CONTINUAR</span><small id="continueInfo"></small></button>
+          <div class="title-row">
+            <button id="btnHow" class="btn btn-ghost" type="button"><span class="ico" data-ico="help"></span>COMO JOGAR</button>
+            <button id="btnOptions" class="btn btn-ghost" type="button"><span class="ico" data-ico="gear"></span>OPÇÕES</button>
+          </div>
+        </nav>
+      </div>
+      <p class="title-foot">Educação Digital · Pensamento computacional · 6º e 7º ano</p>
+    </section>
+
+    <!-- ================= MAPA DE FASES ================= -->
+    <section id="screen-map" class="screen" aria-label="Mapa de fases">
+      <header class="topbar">
+        <button class="btn btn-icon" id="mapHome" type="button" aria-label="Tela inicial" title="Tela inicial"><span class="ico" data-ico="home"></span></button>
+        <div class="topbar-title"><strong>Mapa das Fases</strong><span id="mapProgress"></span></div>
+        <div class="star-total" id="mapStars"></div>
+        <button class="btn btn-icon" id="mapOptions" type="button" aria-label="Opções" title="Opções"><span class="ico" data-ico="gear"></span></button>
+      </header>
+      <div class="map-scroll" id="mapScroll">
+        <div class="map-worlds" id="mapWorlds"></div>
+      </div>
+    </section>
+
+    <!-- ================= TELA DE JOGO ================= -->
+    <section id="screen-game" class="screen" aria-label="Fase">
+      <header class="topbar game-top">
+        <button class="btn btn-icon" id="gameMap" type="button" aria-label="Voltar ao mapa" title="Voltar ao mapa"><span class="ico" data-ico="map"></span></button>
+        <div class="level-id">
+          <span class="level-num" id="levelNum">01</span>
+          <div class="level-names"><small id="levelWorld">Floresta dos Algoritmos</small><strong id="levelName">Primeiros passos</strong></div>
+        </div>
+        <div class="level-stars" id="levelStars" aria-label="Melhor resultado"></div>
+        <button class="btn btn-help" id="gameHelp" type="button"><span class="ico" data-ico="bulb"></span><span class="lbl">AJUDA</span></button>
+        <button class="btn btn-icon" id="gameOptions" type="button" aria-label="Opções" title="Opções"><span class="ico" data-ico="gear"></span></button>
+      </header>
+      <main class="game-layout">
+        <section class="panel stage" id="stage" aria-label="Cenário">
+          <div class="mission" id="mission"></div>
+          <div class="board-wrap" id="boardWrap"></div>
+          <div class="feedback" id="feedback" role="status" aria-live="polite" hidden></div>
+          <div class="status" id="status" aria-live="polite"></div>
+        </section>
+        <section class="panel toolbox" id="toolbox" aria-label="Caixa de blocos">
+          <h2 class="panel-title"><span class="ico" data-ico="blocks"></span>BLOCOS</h2>
+          <div class="palette" id="palette"></div>
+          <div class="trash-zone" aria-hidden="true"><span class="ico" data-ico="trash"></span>Solte aqui para remover</div>
+          <p class="toolbox-tip">Arraste um bloco ou toque nele para adicioná-lo.</p>
+        </section>
+        <section class="panel program" aria-label="Área de programação">
+          <div class="program-head">
+            <h2 class="panel-title"><span class="ico" data-ico="code"></span>SEU ALGORITMO</h2>
+            <div class="counters" id="counters"></div>
+          </div>
+          <div class="workspace" id="workspace">
+            <div class="hat"><span class="ico" data-ico="flag"></span>QUANDO EXECUTAR</div>
+            <div class="blk-list root" id="rootList" data-list="root" role="list" data-empty="Arraste os blocos para cá"></div>
+          </div>
+          <div class="controls" id="controls">
+            <button class="btn btn-run" id="btnRun" type="button"><span class="ico" data-ico="play"></span>EXECUTAR</button>
+            <button class="btn btn-ctrl" id="btnPause" type="button" disabled><span class="ico" data-ico="pause"></span><span class="lbl">PAUSAR</span></button>
+            <button class="btn btn-ctrl" id="btnReset" type="button"><span class="ico" data-ico="reset"></span><span class="lbl">REINICIAR EXECUÇÃO</span></button>
+            <button class="btn btn-ctrl btn-danger-soft" id="btnClear" type="button"><span class="ico" data-ico="trash"></span><span class="lbl">LIMPAR PROGRAMA</span></button>
+            <button class="btn btn-speed" id="btnSpeed" type="button" title="Velocidade da animação"><span class="ico" data-ico="speed"></span><span id="speedLbl">Normal</span></button>
+          </div>
+        </section>
+      </main>
+    </section>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <canvas id="fx" class="fx-canvas" aria-hidden="true"></canvas>
+  <noscript><p style="padding:2rem;font:700 18px sans-serif">O CODE QUEST precisa do JavaScript ativado no navegador.</p></noscript>
+
+  <script src="js/engine.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/board.js"></script>
+  <script src="js/blocks.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

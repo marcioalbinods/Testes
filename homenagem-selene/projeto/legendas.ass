@@ -1,0 +1,72 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Leg,Montserrat Medium,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H8C0A0806,0,0,0,0,100,100,0.3,0,4,14,0,2,160,160,58,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:10.96,0:02:14.58,Leg,,0,0,0,,{\fad(120,120)}Que bom, Selene, estar aqui e\Nprestar essa homenagem para você,
+Dialogue: 0,0:02:14.60,0:02:17.04,Leg,,0,0,0,,{\fad(120,120)}uma amiga querida, dedicada,
+Dialogue: 0,0:02:17.06,0:02:20.68,Leg,,0,0,0,,{\fad(120,120)}que cumpre sua missão todos os dias\Npassando conhecimento aos nossos alunos.
+Dialogue: 0,0:02:20.70,0:02:24.98,Leg,,0,0,0,,{\fad(120,120)}Oi, Selene, é um imenso prazer estar\Naqui fazendo essa homenagem para você.
+Dialogue: 0,0:02:25.00,0:02:29.14,Leg,,0,0,0,,{\fad(120,120)}Nós, que começamos o magistério\Njuntos, alguns aninhos atrás,
+Dialogue: 0,0:02:29.16,0:02:33.52,Leg,,0,0,0,,{\fad(120,120)}e tendo você como uma companheira,\Nmuito, sempre fiel e leal.
+Dialogue: 0,0:02:33.54,0:02:35.66,Leg,,0,0,0,,{\fad(120,120)}Isso é muito importante. É muito importante.
+Dialogue: 0,0:02:35.68,0:02:40.02,Leg,,0,0,0,,{\fad(120,120)}Agradeço a Deus por nossa\Ncaminhada juntos no magistério.
+Dialogue: 0,0:02:40.04,0:02:45.48,Leg,,0,0,0,,{\fad(120,120)}E também quero parabenizar os\Nnossos alunos que estão se formando,
+Dialogue: 0,0:02:45.50,0:02:50.04,Leg,,0,0,0,,{\fad(120,120)}que vai começar o primeiro\Npasso dessa nova trajetória.
+Dialogue: 0,0:02:50.06,0:02:52.89,Leg,,0,0,0,,{\fad(120,120)}Que vocês sejam muito, mas muito felizes.
+Dialogue: 0,0:02:53.52,0:02:54.62,Leg,,0,0,0,,{\fad(120,120)}Parabéns, formandos!
+Dialogue: 0,0:02:54.64,0:02:57.35,Leg,,0,0,0,,{\fad(120,120)}Acho que eu deixei alguma\Nsementinha aí, hein?
+Dialogue: 0,0:02:57.54,0:02:58.84,Leg,,0,0,0,,{\fad(120,120)}Beijos!
+Dialogue: 0,0:03:45.50,0:03:47.10,Leg,,0,0,0,,{\fad(120,120)}Oi, mãe, surpresa!
+Dialogue: 0,0:03:47.12,0:03:50.45,Leg,,0,0,0,,{\fad(120,120)}Me pediram para falar umas coisinhas,
+Dialogue: 0,0:03:50.72,0:03:53.70,Leg,,0,0,0,,{\fad(120,120)}e eu vou falar para vocês que crescer
+Dialogue: 0,0:03:53.72,0:03:57.80,Leg,,0,0,0,,{\fad(120,120)}tendo uma professora de\Nmatemática dentro de casa
+Dialogue: 0,0:03:57.82,0:04:00.05,Leg,,0,0,0,,{\fad(120,120)}foi uma experiência incrível.
+Dialogue: 0,0:04:00.82,0:04:05.00,Leg,,0,0,0,,{\fad(120,120)}Desde muito pequena, eu via os\Nmomentos de preparação das aulas,
+Dialogue: 0,0:04:05.02,0:04:09.25,Leg,,0,0,0,,{\fad(120,120)}as atividades, as provas para\Ncorrigir, os planejamentos,
+Dialogue: 0,0:04:09.92,0:04:15.10,Leg,,0,0,0,,{\fad(120,120)}e eu percebi que ser professor vai\Nmuito além de entrar na sala de aula,
+Dialogue: 0,0:04:15.12,0:04:17.80,Leg,,0,0,0,,{\fad(120,120)}falar para o aluno sentar\Ne explicar o conteúdo.
+Dialogue: 0,0:04:17.82,0:04:22.40,Leg,,0,0,0,,{\fad(120,120)}Era estudar, planejar, buscar maneiras\Nde fazer os alunos entenderem,
+Dialogue: 0,0:04:22.42,0:04:25.90,Leg,,0,0,0,,{\fad(120,120)}ter paciência, coisa que\Nela não tinha comigo,
+Dialogue: 0,0:04:25.92,0:04:29.60,Leg,,0,0,0,,{\fad(120,120)}e acreditar no potencial de cada estudante.
+Dialogue: 0,0:04:29.62,0:04:33.30,Leg,,0,0,0,,{\fad(120,120)}Eu vi uma mulher que\Nconciliava a vida pessoal
+Dialogue: 0,0:04:33.32,0:04:37.40,Leg,,0,0,0,,{\fad(120,120)}com as responsabilidades de\Numa profissão que exige tanto,
+Dialogue: 0,0:04:37.42,0:04:40.70,Leg,,0,0,0,,{\fad(120,120)}e ela levava para casa não\Nsó materiais de trabalho,
+Dialogue: 0,0:04:40.72,0:04:43.80,Leg,,0,0,0,,{\fad(120,120)}mas também preocupações,\Nconquistas, histórias
+Dialogue: 0,0:04:43.82,0:04:46.10,Leg,,0,0,0,,{\fad(120,120)}e carinho pelos alunos.
+Dialogue: 0,0:04:46.12,0:04:48.20,Leg,,0,0,0,,{\fad(120,120)}E eu fico sabendo de tudo, tá, gente?
+Dialogue: 0,0:04:48.22,0:04:50.95,Leg,,0,0,0,,{\fad(120,120)}Porque ela me conta e eu tenho que escutar.
+Dialogue: 0,0:04:52.52,0:04:56.45,Leg,,0,0,0,,{\fad(120,120)}Desde cedo, eu participei de passeios,
+Dialogue: 0,0:04:56.62,0:05:01.00,Leg,,0,0,0,,{\fad(120,120)}de todas as festas juninas,\Ndas confraternizações dos professores.
+Dialogue: 0,0:05:01.02,0:05:03.70,Leg,,0,0,0,,{\fad(120,120)}Teve uma época que eu virei\Nmascote da Oliveira Viana,
+Dialogue: 0,0:05:03.72,0:05:06.13,Leg,,0,0,0,,{\fad(120,120)}de tanto que eu ia para a escola com ela.
+Dialogue: 0,0:05:06.72,0:05:08.60,Leg,,0,0,0,,{\fad(120,120)}Participei das apresentações de TCA,
+Dialogue: 0,0:05:08.62,0:05:13.60,Leg,,0,0,0,,{\fad(120,120)}eu lembro dos ensaios das coreografias\Nde Grease na sala de casa,
+Dialogue: 0,0:05:13.62,0:05:17.25,Leg,,0,0,0,,{\fad(120,120)}isso foi uma pérola que só\Nquem viveu aquela época sabe.
+Dialogue: 0,0:05:18.22,0:05:22.10,Leg,,0,0,0,,{\fad(120,120)}Durante a pandemia, eu precisei\Najudar a gravar as videoaulas.
+Dialogue: 0,0:05:22.12,0:05:25.60,Leg,,0,0,0,,{\fad(120,120)}Foi nesse momento que eu enxerguei\Nainda mais o quanto ela se importava
+Dialogue: 0,0:05:25.62,0:05:28.10,Leg,,0,0,0,,{\fad(120,120)}com o trabalho,\Nprincipalmente com os alunos.
+Dialogue: 0,0:05:28.12,0:05:32.90,Leg,,0,0,0,,{\fad(120,120)}E mesmo diante de tantas dificuldades,\Nde uma realidade completamente diferente,
+Dialogue: 0,0:05:32.92,0:05:35.70,Leg,,0,0,0,,{\fad(120,120)}ela se reinventava para continuar ensinando,
+Dialogue: 0,0:05:35.72,0:05:40.75,Leg,,0,0,0,,{\fad(120,120)}buscando maneira de chegar até os alunos e\Nfazer com que a aprendizagem não parasse.
+Dialogue: 0,0:05:40.82,0:05:43.80,Leg,,0,0,0,,{\fad(120,120)}Eu tenho muito orgulho da\Nprofessora que minha mãe é,
+Dialogue: 0,0:05:43.82,0:05:46.20,Leg,,0,0,0,,{\fad(120,120)}da história que ela\Nconstruiu no Oliveira Viana.
+Dialogue: 0,0:05:46.22,0:05:48.20,Leg,,0,0,0,,{\fad(120,120)}São mais de 22 anos.
+Dialogue: 0,0:05:48.22,0:05:50.80,Leg,,0,0,0,,{\fad(120,120)}Eu tenho 23, então é uma vida.
+Dialogue: 0,0:05:50.82,0:05:56.15,Leg,,0,0,0,,{\fad(120,120)}E mesmo que eu não tenha aprendido matemática\Ncom tanta facilidade dentro de casa,
+Dialogue: 0,0:05:56.32,0:06:01.95,Leg,,0,0,0,,{\fad(120,120)}eu aprendi muito sobre compromisso,\Nsobre dedicação e amor pelo que se faz.
+Dialogue: 0,0:06:02.02,0:06:04.40,Leg,,0,0,0,,{\fad(120,120)}Eu queria atravessar…
+Dialogue: 0,0:06:04.42,0:06:07.70,Leg,,0,0,0,,{\fad(120,120)}poder atravessar essa distância\Nentre Brasil e Estados Unidos,
+Dialogue: 0,0:06:07.72,0:06:11.50,Leg,,0,0,0,,{\fad(120,120)}estar aí, te abraçar, viver\Ntodos os momentos ao seu lado,
+Dialogue: 0,0:06:11.52,0:06:17.20,Leg,,0,0,0,,{\fad(120,120)}porque quem conhece a gente sabe\Nque nós éramos muito próximos,
+Dialogue: 0,0:06:17.22,0:06:20.90,Leg,,0,0,0,,{\fad(120,120)}e é difícil não estar presente fisicamente,
+Dialogue: 0,0:06:20.92,0:06:24.00,Leg,,0,0,0,,{\fad(120,120)}mas eu espero que você nunca\Nduvide do quanto você é amada.
+Dialogue: 0,0:06:24.02,0:06:25.75,Leg,,0,0,0,,{\fad(120,120)}Te amo.

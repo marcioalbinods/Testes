@@ -12,10 +12,13 @@ SER_SB = FD + 'cormorant-garamond-latin-600-normal.ttf'
 ITA = FD + 'cormorant-garamond-latin-500-italic.ttf'
 SANS = FD + 'montserrat-latin-300-normal.ttf'
 
+PACE = 0.8   # photos and cards ~20% faster (videos untouched)
 clips = []; t = 0.0
 def add(c, gap=0.0, overlap=0.0):
     """append clip sequentially. gap>0 = pause after previous end; overlap>0 = crossfade."""
     global t
+    if c['type'] in ('card', 'photo'):
+        c['dur'] = round(max(c['dur'] * PACE, c['fi'] + c['fo'] + 1.6), 2)
     c['start'] = t + gap - overlap
     t = c['start'] + c['dur']
     clips.append(c); return c
@@ -61,9 +64,9 @@ marks['amigos_start'] = t + 0.6
 add({'type': 'video', 'path': VID_LUCI, 'src_in': a['in'], 'dur': a['out'] - a['in'], 'fi': 1.0, 'fo': 1.4, 'name': 'luci'}, gap=0.6)
 marks['amigos_end'] = t
 # ---------------- MOMENTO 3 ----------------
-add(card('Amizades assim não se despedem.\nApenas ganham novos caminhos.', 64, dur=6.5), gap=0.6)
-add(card('A sala de aula pode ficar para trás.\nMas cada lição de carinho que você deixou\nsegue viva em quem teve a sorte de aprender com você.', 58, dur=9.5), gap=0.4)
-add(card('Você ensinou com paciência, com alegria\ne com a generosidade de quem sempre\nsoube cuidar das pessoas.', 60, dur=9.0, rule=True), gap=0.4)
+add(card('Amizades assim não se medem pelo tempo.\nSe medem pelo que fica no coração.', 64, dur=6.5), gap=0.6)
+add(card('Cada lição de carinho que você compartilha\nsegue viva em quem tem a sorte\nde aprender com você.', 58, dur=9.5), gap=0.4)
+add(card('Você ensina com paciência, com alegria\ne com a generosidade de quem sempre\nsoube cuidar das pessoas.', 60, dur=9.0, rule=True), gap=0.4)
 marks['m3_end'] = t
 # ---------------- MOMENTO 4 (surpresa) ----------------
 marks['dark_start'] = t + 0.5
@@ -77,11 +80,11 @@ marks['filha_end'] = t
 marks['montage_start'] = t + 3.0
 marks['final_start'] = t + 3.0
 add({'type': 'card', 'dur': 13.0, 'fi': 2.0, 'fo': 1.6, 'blocks': [
-    {'text': 'O tempo pode mudar os caminhos.', 'font': ITA, 'size': 62, 'lh': 1.4},
-    {'text': 'A rotina pode mudar de endereço.', 'font': ITA, 'size': 62, 'lh': 1.4, 'gap_before': 6},
-    {'text': 'Mas o afeto verdadeiro permanece.', 'font': ITA, 'size': 62, 'lh': 1.4, 'gap_before': 6}]}, gap=3.0)
+    {'text': 'Há histórias que se escrevem com dedicação.', 'font': ITA, 'size': 62, 'lh': 1.4},
+    {'text': 'Há caminhos que se constroem com afeto.', 'font': ITA, 'size': 62, 'lh': 1.4, 'gap_before': 6},
+    {'text': 'E há pessoas que fazem toda a diferença.', 'font': ITA, 'size': 62, 'lh': 1.4, 'gap_before': 6}]}, gap=3.0)
 add(card('Gratidão por cada dia de entrega, por cada gesto de cuidado\ne por tudo o que você representa\npara tantas pessoas.', 58, dur=9.5), gap=0.3)
-add(card('Que esta nova fase seja leve, alegre\ne cheia de bons encontros,\ncomo foi a sua história até aqui.', 62, dur=8.5), gap=0.3)
+add(card('Que a sua trajetória siga leve, alegre\ne cheia de bons encontros,\ncomo tem sido até aqui.', 62, dur=8.5), gap=0.3)
 add({'type': 'card', 'dur': 11.0, 'fi': 2.2, 'fo': 3.0, 'blocks': [
     {'text': 'Com carinho, admiração\ne muito amor.', 'font': SER, 'size': 76, 'lh': 1.25},
     {'rule': True, 'gap': 40, 'w': 90},
@@ -89,7 +92,7 @@ add({'type': 'card', 'dur': 11.0, 'fi': 2.2, 'fo': 3.0, 'blocks': [
 total = t + 2.0
 marks['end'] = total
 
-fc = [c for c in clips if c['type'] == 'card' and c['blocks'][0]['text'].startswith('O tempo pode')][0]
+fc = [c for c in clips if c['type'] == 'card' and c['blocks'][0]['text'].startswith('Há histórias que se')][0]
 i = clips.index(fc); clips.pop(i)
 lines = [b['text'] for b in fc['blocks']]
 st = fc['start']

@@ -12,10 +12,13 @@ SER_SB = FD + 'cormorant-garamond-latin-600-normal.ttf'
 ITA = FD + 'cormorant-garamond-latin-500-italic.ttf'
 SANS = FD + 'montserrat-latin-300-normal.ttf'
 
+PACE = 0.8   # photos and cards ~20% faster (videos untouched)
 clips = []; t = 0.0
 def add(c, gap=0.0, overlap=0.0):
     """append clip sequentially. gap>0 = pause after previous end; overlap>0 = crossfade."""
     global t
+    if c['type'] in ('card', 'photo'):
+        c['dur'] = round(max(c['dur'] * PACE, c['fi'] + c['fo'] + 1.6), 2)
     c['start'] = t + gap - overlap
     t = c['start'] + c['dur']
     clips.append(c); return c
@@ -64,8 +67,8 @@ add({'type': 'video', 'path': VID_AMIGOS, 'src_in': a['in'], 'dur': a['out'] - a
 marks['amigos_end'] = t
 # ---------------- MOMENTO 3 ----------------
 add(card('Amizades que se transformaram em histórias.', 62, dur=5.5), gap=0.6)
-add(card('Uma carreira pode chegar ao fim.\nMas aquilo que plantamos no coração das pessoas\ncontinua florescendo.', 62, dur=8.5), gap=0.4)
-add(card('Você ensinou muito mais do que estava escrito nos livros.\nEnsinou com sua presença, suas atitudes, sua dedicação\ne, principalmente, com seu jeito de ser.', 56, dur=10.5, rule=True), gap=0.4)
+add(card('Uma carreira assim não se mede em anos.\nMede-se em tudo o que floresce\nno coração das pessoas.', 62, dur=8.5), gap=0.4)
+add(card('Você ensina muito mais do que está escrito nos livros.\nEnsina com sua presença, suas atitudes, sua dedicação\ne, principalmente, com seu jeito de ser.', 56, dur=10.5, rule=True), gap=0.4)
 marks['m3_end'] = t
 # ---------------- MOMENTO 4 (surpresa) ----------------
 marks['dark_start'] = t + 0.5
@@ -84,10 +87,10 @@ add(photo(7, 9.0, mode='cover'), overlap=1.4)
 marks['final_start'] = t + 0.8
 add({'type': 'card', 'dur': 13.0, 'fi': 2.0, 'fo': 1.6, 'blocks': [
     {'text': 'Algumas distâncias não diminuem o amor.', 'font': ITA, 'size': 62, 'lh': 1.4},
-    {'text': 'Algumas despedidas não apagam histórias.', 'font': ITA, 'size': 62, 'lh': 1.4, 'gap_before': 6},
+    {'text': 'Algumas histórias atravessam o tempo.', 'font': ITA, 'size': 62, 'lh': 1.4, 'gap_before': 6},
     {'text': 'E alguns legados jamais terminam.', 'font': ITA, 'size': 62, 'lh': 1.4, 'gap_before': 6}]}, gap=0.8)
-add(card('Obrigada por tudo o que você foi, por tudo o que fez\ne por tudo o que continuará representando\nna vida de tantas pessoas.', 58, dur=9.5), gap=0.3)
-add(card('Que esta nova etapa seja tão bonita\nquanto a história que você construiu.', 64, dur=8.0), gap=0.3)
+add(card('Obrigada por tudo o que você é, por tudo o que faz\ne por tudo o que representa\nna vida de tantas pessoas.', 58, dur=9.5), gap=0.3)
+add(card('Que a sua história continue inspirando\ntodos que têm a sorte de cruzar o seu caminho.', 64, dur=8.0), gap=0.3)
 add({'type': 'card', 'dur': 11.0, 'fi': 2.2, 'fo': 3.0, 'blocks': [
     {'text': 'Com todo nosso carinho,\nadmiração e gratidão.', 'font': SER, 'size': 76, 'lh': 1.25},
     {'rule': True, 'gap': 40, 'w': 90},

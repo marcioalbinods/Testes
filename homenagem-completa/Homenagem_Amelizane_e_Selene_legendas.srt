@@ -1,477 +1,477 @@
 1
-00:00:06,800 --> 00:00:07,960
+00:00:06,100 --> 00:00:07,260
 Oi, Selene, oi, Mel,
 
 2
-00:00:07,980 --> 00:00:09,240
+00:00:07,280 --> 00:00:08,540
 tudo bem com vocês?
 
 3
-00:00:09,260 --> 00:00:10,300
+00:00:08,560 --> 00:00:09,600
 Beijão pra vocês,
 
 4
-00:00:10,320 --> 00:00:12,220
+00:00:09,620 --> 00:00:11,520
 saudades de vocês também, tá bom?
 
 5
-00:00:12,240 --> 00:00:13,850
+00:00:11,540 --> 00:00:13,150
 Beijos, tchau!
 
 6
-00:02:25,920 --> 00:02:29,350
+00:02:00,320 --> 00:02:03,750
 E aí, Amelzinha, tudo bem?
 
 7
-00:02:30,220 --> 00:02:34,350
+00:02:04,620 --> 00:02:08,750
 Saudades, amiga. Nem tanto assim,
 a gente se viu esses dias, né?
 
 8
-00:02:34,820 --> 00:02:40,400
+00:02:09,220 --> 00:02:14,800
 Mas fiquei muito feliz pelo convite
 de vir aqui te deixar uma mensagem,
 
 9
-00:02:40,420 --> 00:02:41,950
+00:02:14,820 --> 00:02:16,350
 minha querida amiga.
 
 10
-00:02:42,220 --> 00:02:46,800
+00:02:16,620 --> 00:02:21,200
 Neste momento muito especial,
 que você vai iniciar um novo ciclo,
 
 11
-00:02:46,820 --> 00:02:49,600
+00:02:21,220 --> 00:02:24,000
 um novo capítulo na sua vida,
 
 12
-00:02:49,620 --> 00:02:54,700
+00:02:24,020 --> 00:02:29,100
 e que você seja muito feliz
 por essa conquista, né?
 
 13
-00:02:54,720 --> 00:02:58,950
+00:02:29,120 --> 00:02:33,350
 E eu sinto muita saudade da
 nossa rotina que nós tínhamos.
 
 14
-00:02:59,520 --> 00:03:04,000
+00:02:33,920 --> 00:02:38,400
 Como esquecer que foi no nosso
 trabalho, a nossa parceria,
 
 15
-00:03:04,020 --> 00:03:07,800
+00:02:38,420 --> 00:02:42,200
 as nossas caronas diárias,
 a caminho da escola,
 
 16
-00:03:07,820 --> 00:03:11,400
+00:02:42,220 --> 00:02:45,800
 as inúmeras confidências que realizávamos,
 
 17
-00:03:11,420 --> 00:03:16,100
+00:02:45,820 --> 00:02:50,500
 os nossos desabafos,
 as gargalhadas e os conselhos.
 
 18
-00:03:16,120 --> 00:03:19,550
+00:02:50,520 --> 00:02:53,950
 Por que esquecer? Jamais, né?
 
 19
-00:03:19,620 --> 00:03:24,000
+00:02:54,020 --> 00:02:58,400
 E o que dizer dos nossos shows, passeios,
 
 20
-00:03:24,020 --> 00:03:28,650
+00:02:58,420 --> 00:03:03,050
 tantas aventuras que tornaram a
 nossa amizade ainda mais especial.
 
 21
-00:03:29,320 --> 00:03:32,700
+00:03:03,720 --> 00:03:07,100
 A escola nos aproximou, de fato,
 
 22
-00:03:32,720 --> 00:03:36,250
+00:03:07,120 --> 00:03:10,650
 mas a vida nos tornou grandes amigas.
 
 23
-00:03:36,420 --> 00:03:41,050
+00:03:10,820 --> 00:03:15,450
 Construímos uma amizade que
 ultrapassou os muros da escola.
 
 24
-00:03:41,620 --> 00:03:45,450
+00:03:16,020 --> 00:03:19,850
 E eu quero levar isso para sempre comigo.
 
 25
-00:03:45,720 --> 00:03:49,600
+00:03:20,120 --> 00:03:24,000
 E que a aposentadoria lhe
 traga novas experiências.
 
 26
-00:03:49,620 --> 00:03:55,600
+00:03:24,020 --> 00:03:30,000
 Experiências, viagens, descanso
 e muitos motivos para sorrir.
 
 27
-00:03:55,620 --> 00:04:01,350
+00:03:30,020 --> 00:03:35,750
 Você merece viver intensamente
 cada momento deste novo ciclo.
 
 28
-00:04:01,420 --> 00:04:05,000
+00:03:35,820 --> 00:03:39,400
 E nada de despedidas, nada.
 
 29
-00:04:05,020 --> 00:04:09,150
+00:03:39,420 --> 00:03:43,550
 Não quero me despedir de você,
 quero ter muitos encontros contigo.
 
 30
-00:04:09,820 --> 00:04:14,850
+00:03:44,220 --> 00:03:49,250
 Ainda temos muitos shows para assistir,
 muitos lugares para conhecer,
 
 31
-00:04:15,020 --> 00:04:18,100
+00:03:49,420 --> 00:03:52,500
 muitas histórias para compartilhar.
 
 32
-00:04:18,120 --> 00:04:19,600
+00:03:52,520 --> 00:03:54,000
 Amo você.
 
 33
-00:04:19,620 --> 00:04:21,300
+00:03:54,020 --> 00:03:55,700
 Minha amiga, de coração.
 
 34
-00:04:21,320 --> 00:04:27,450
+00:03:55,720 --> 00:04:01,850
 E que você seja infinitamente
 feliz nessa nova etapa da sua vida.
 
 35
-00:04:27,720 --> 00:04:29,900
+00:04:02,120 --> 00:04:04,300
 Parabéns. Seja feliz.
 
 36
-00:04:29,920 --> 00:04:31,850
+00:04:04,320 --> 00:04:06,250
 Te amo, viu?
 
 37
-00:05:19,300 --> 00:05:22,200
+00:04:46,700 --> 00:04:49,600
 Oi, mãe, tudo joia?
 
 38
-00:05:22,220 --> 00:05:24,700
+00:04:49,620 --> 00:04:52,100
 Nós aqui gravando esse vídeo para você.
 
 39
-00:05:24,720 --> 00:05:29,100
+00:04:52,120 --> 00:04:56,500
 Que alegria ver seu trabalho aí,
 sua dedicação sendo reconhecidos.
 
 40
-00:05:29,120 --> 00:05:32,900
+00:04:56,520 --> 00:05:00,300
 Que essa homenagem seja
 apenas um pequeno reflexo
 
 41
-00:05:32,920 --> 00:05:37,100
+00:05:00,320 --> 00:05:04,500
 de todo carinho, amor e conhecimento
 que você compartilha aí com seus alunos.
 
 42
-00:05:37,120 --> 00:05:41,300
+00:05:04,520 --> 00:05:08,700
 Você merece todo esse reconhecimento,
 e temos muito orgulho de você.
 
 43
-00:05:41,320 --> 00:05:44,000
+00:05:08,720 --> 00:05:11,400
 A gente tem muito orgulho
 de você, mãe, parabéns.
 
 44
-00:05:44,020 --> 00:05:46,100
+00:05:11,420 --> 00:05:13,500
 Temos muito orgulho, te amamos muito, viu?
 
 45
-00:05:46,120 --> 00:05:47,950
+00:05:13,520 --> 00:05:15,350
 Sim, beijos!
 
 46
-00:05:48,920 --> 00:05:50,250
+00:05:16,320 --> 00:05:17,650
 Tchau!
 
 47
-00:08:51,360 --> 00:08:54,980
+00:07:43,860 --> 00:07:47,480
 Que bom, Selene, estar aqui e
 prestar essa homenagem para você,
 
 48
-00:08:55,000 --> 00:08:57,440
+00:07:47,500 --> 00:07:49,940
 uma amiga querida, dedicada,
 
 49
-00:08:57,460 --> 00:09:01,080
+00:07:49,960 --> 00:07:53,580
 que cumpre sua missão todos os dias
 passando conhecimento aos nossos alunos.
 
 50
-00:09:01,100 --> 00:09:05,380
+00:07:53,600 --> 00:07:57,880
 Oi, Selene, é um imenso prazer estar
 aqui fazendo essa homenagem para você.
 
 51
-00:09:05,400 --> 00:09:09,540
+00:07:57,900 --> 00:08:02,040
 Nós, que começamos o magistério
 juntos, alguns aninhos atrás,
 
 52
-00:09:09,560 --> 00:09:13,920
+00:08:02,060 --> 00:08:06,420
 e tendo você como uma companheira,
 muito, sempre fiel e leal.
 
 53
-00:09:13,940 --> 00:09:16,060
+00:08:06,440 --> 00:08:08,560
 Isso é muito importante. É muito importante.
 
 54
-00:09:16,080 --> 00:09:20,420
+00:08:08,580 --> 00:08:12,920
 Agradeço a Deus por nossa
 caminhada juntos no magistério.
 
 55
-00:09:20,440 --> 00:09:25,880
+00:08:12,940 --> 00:08:18,380
 E também quero parabenizar os
 nossos alunos que estão se formando,
 
 56
-00:09:25,900 --> 00:09:30,440
+00:08:18,400 --> 00:08:22,940
 que vai começar o primeiro
 passo dessa nova trajetória.
 
 57
-00:09:30,460 --> 00:09:33,290
+00:08:22,960 --> 00:08:25,790
 Que vocês sejam muito, mas muito felizes.
 
 58
-00:09:33,920 --> 00:09:35,020
+00:08:26,420 --> 00:08:27,520
 Parabéns, formandos!
 
 59
-00:09:35,040 --> 00:09:37,746
+00:08:27,540 --> 00:08:30,250
 Acho que eu deixei alguma
 sementinha aí, hein?
 
 60
-00:09:37,940 --> 00:09:39,240
+00:08:30,440 --> 00:08:31,740
 Beijos!
 
 61
-00:10:25,900 --> 00:10:27,500
+00:09:12,200 --> 00:09:13,800
 Oi, mãe, surpresa!
 
 62
-00:10:27,520 --> 00:10:30,850
+00:09:13,820 --> 00:09:17,150
 Me pediram para falar umas coisinhas,
 
 63
-00:10:31,120 --> 00:10:34,100
+00:09:17,420 --> 00:09:20,400
 e eu vou falar para vocês que crescer
 
 64
-00:10:34,120 --> 00:10:38,200
+00:09:20,420 --> 00:09:24,500
 tendo uma professora de
 matemática dentro de casa
 
 65
-00:10:38,220 --> 00:10:40,450
+00:09:24,520 --> 00:09:26,750
 foi uma experiência incrível.
 
 66
-00:10:41,220 --> 00:10:45,400
+00:09:27,520 --> 00:09:31,700
 Desde muito pequena, eu via os
 momentos de preparação das aulas,
 
 67
-00:10:45,420 --> 00:10:49,650
+00:09:31,720 --> 00:09:35,950
 as atividades, as provas para
 corrigir, os planejamentos,
 
 68
-00:10:50,320 --> 00:10:55,500
+00:09:36,620 --> 00:09:41,800
 e eu percebi que ser professor vai
 muito além de entrar na sala de aula,
 
 69
-00:10:55,520 --> 00:10:58,200
+00:09:41,820 --> 00:09:44,500
 falar para o aluno sentar
 e explicar o conteúdo.
 
 70
-00:10:58,220 --> 00:11:02,800
+00:09:44,520 --> 00:09:49,100
 Era estudar, planejar, buscar maneiras
 de fazer os alunos entenderem,
 
 71
-00:11:02,820 --> 00:11:06,300
+00:09:49,120 --> 00:09:52,600
 ter paciência, coisa que
 ela não tinha comigo,
 
 72
-00:11:06,320 --> 00:11:10,000
+00:09:52,620 --> 00:09:56,300
 e acreditar no potencial de cada estudante.
 
 73
-00:11:10,020 --> 00:11:13,700
+00:09:56,320 --> 00:10:00,000
 Eu vi uma mulher que
 conciliava a vida pessoal
 
 74
-00:11:13,720 --> 00:11:17,800
+00:10:00,020 --> 00:10:04,100
 com as responsabilidades de
 uma profissão que exige tanto,
 
 75
-00:11:17,820 --> 00:11:21,100
+00:10:04,120 --> 00:10:07,400
 e ela levava para casa não
 só materiais de trabalho,
 
 76
-00:11:21,120 --> 00:11:24,200
+00:10:07,420 --> 00:10:10,500
 mas também preocupações,
 conquistas, histórias
 
 77
-00:11:24,220 --> 00:11:26,500
+00:10:10,520 --> 00:10:12,800
 e carinho pelos alunos.
 
 78
-00:11:26,520 --> 00:11:28,600
+00:10:12,820 --> 00:10:14,900
 E eu fico sabendo de tudo, tá, gente?
 
 79
-00:11:28,620 --> 00:11:31,350
+00:10:14,920 --> 00:10:17,650
 Porque ela me conta e eu tenho que escutar.
 
 80
-00:11:32,920 --> 00:11:36,850
+00:10:19,220 --> 00:10:23,150
 Desde cedo, eu participei de passeios,
 
 81
-00:11:37,020 --> 00:11:41,400
+00:10:23,320 --> 00:10:27,700
 de todas as festas juninas,
 das confraternizações dos professores.
 
 82
-00:11:41,420 --> 00:11:44,100
+00:10:27,720 --> 00:10:30,400
 Teve uma época que eu virei
 mascote da Oliveira Viana,
 
 83
-00:11:44,120 --> 00:11:46,532
+00:10:30,420 --> 00:10:32,830
 de tanto que eu ia para a escola com ela.
 
 84
-00:11:47,120 --> 00:11:49,000
+00:10:33,420 --> 00:10:35,300
 Participei das apresentações de TCA,
 
 85
-00:11:49,020 --> 00:11:54,000
+00:10:35,320 --> 00:10:40,300
 eu lembro dos ensaios das coreografias
 de Grease na sala de casa,
 
 86
-00:11:54,020 --> 00:11:57,650
+00:10:40,320 --> 00:10:43,950
 isso foi uma pérola que só
 quem viveu aquela época sabe.
 
 87
-00:11:58,620 --> 00:12:02,500
+00:10:44,920 --> 00:10:48,800
 Durante a pandemia, eu precisei
 ajudar a gravar as videoaulas.
 
 88
-00:12:02,520 --> 00:12:06,000
+00:10:48,820 --> 00:10:52,300
 Foi nesse momento que eu enxerguei
 ainda mais o quanto ela se importava
 
 89
-00:12:06,020 --> 00:12:08,500
+00:10:52,320 --> 00:10:54,800
 com o trabalho,
 principalmente com os alunos.
 
 90
-00:12:08,520 --> 00:12:13,300
+00:10:54,820 --> 00:10:59,600
 E mesmo diante de tantas dificuldades,
 de uma realidade completamente diferente,
 
 91
-00:12:13,320 --> 00:12:16,100
+00:10:59,620 --> 00:11:02,400
 ela se reinventava para continuar ensinando,
 
 92
-00:12:16,120 --> 00:12:21,150
+00:11:02,420 --> 00:11:07,450
 buscando maneira de chegar até os alunos e
 fazer com que a aprendizagem não parasse.
 
 93
-00:12:21,220 --> 00:12:24,200
+00:11:07,520 --> 00:11:10,500
 Eu tenho muito orgulho da
 professora que minha mãe é,
 
 94
-00:12:24,220 --> 00:12:26,600
+00:11:10,520 --> 00:11:12,900
 da história que ela
 construiu no Oliveira Viana.
 
 95
-00:12:26,620 --> 00:12:28,600
+00:11:12,920 --> 00:11:14,900
 São mais de 22 anos.
 
 96
-00:12:28,620 --> 00:12:31,200
+00:11:14,920 --> 00:11:17,500
 Eu tenho 23, então é uma vida.
 
 97
-00:12:31,220 --> 00:12:36,550
+00:11:17,520 --> 00:11:22,850
 E mesmo que eu não tenha aprendido matemática
 com tanta facilidade dentro de casa,
 
 98
-00:12:36,720 --> 00:12:42,350
+00:11:23,020 --> 00:11:28,650
 eu aprendi muito sobre compromisso,
 sobre dedicação e amor pelo que se faz.
 
 99
-00:12:42,420 --> 00:12:44,800
+00:11:28,720 --> 00:11:31,100
 Eu queria atravessar…
 
 100
-00:12:44,820 --> 00:12:48,100
+00:11:31,120 --> 00:11:34,400
 poder atravessar essa distância
 entre Brasil e Estados Unidos,
 
 101
-00:12:48,120 --> 00:12:51,900
+00:11:34,420 --> 00:11:38,200
 estar aí, te abraçar, viver
 todos os momentos ao seu lado,
 
 102
-00:12:51,920 --> 00:12:57,600
+00:11:38,220 --> 00:11:43,900
 porque quem conhece a gente sabe
 que nós éramos muito próximos,
 
 103
-00:12:57,620 --> 00:13:01,300
+00:11:43,920 --> 00:11:47,600
 e é difícil não estar presente fisicamente,
 
 104
-00:13:01,320 --> 00:13:04,400
+00:11:47,620 --> 00:11:50,700
 mas eu espero que você nunca
 duvide do quanto você é amada.
 
 105
-00:13:04,420 --> 00:13:06,150
+00:11:50,720 --> 00:11:52,450
 Te amo.

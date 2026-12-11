@@ -3,7 +3,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FD = R + '/fonts/'
 P = R + '/photos/'
 V = '/root/.claude/uploads/1e30e7c7-d34c-5121-b748-dbf080169229/'
-VID_LUCI = V + '11eb5a55-WhatsApp_Video_2026-12-04_at_17.04.42.mp4'
+VID_LUCI = R + '/luci_ed.mp4'  # Luci sem as frases sobre aposentadoria
 VID_FILHOS = V + 'a92cd3f4-WhatsApp_Video_2026-12-10_at_22.11.33.mp4'
 cfg = json.load(open(R + '/video_cuts.json'))  # {amigos:{in,out}, filha:{in,out}}
 

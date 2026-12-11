@@ -1,33 +1,137 @@
 [
-[1.3, 4.3, "E aí, Amelzinha, tudo bem?"],
-[5.6, 9.3, "Saudades, amiga. Nem tanto assim, a gente se viu esses dias, né?"],
-[10.2, 15.7, "Mas fiquei muito feliz pelo convite de vir aqui te deixar uma mensagem,"],
-[15.8, 16.9, "minha querida amiga."],
-[17.6, 22.1, "Neste momento muito especial, que você vai iniciar um novo ciclo,"],
-[22.2, 24.9, "um novo capítulo na sua vida,"],
-[25.0, 30.0, "e que você seja muito feliz por essa conquista, né?"],
-[30.1, 33.9, "E eu sinto muita saudade da nossa rotina que nós tínhamos."],
-[34.9, 39.3, "Como esquecer que foi no nosso trabalho, a nossa parceria,"],
-[39.4, 43.1, "as nossas caronas diárias, a caminho da escola,"],
-[43.2, 46.7, "as inúmeras confidências que realizávamos,"],
-[46.8, 51.4, "os nossos desabafos, as gargalhadas e os conselhos."],
-[51.5, 54.5, "Por que esquecer? Jamais, né?"],
-[55.0, 59.3, "E o que dizer dos nossos shows, passeios,"],
-[59.4, 63.6, "tantas aventuras que tornaram a nossa amizade ainda mais especial."],
-[64.7, 68.0, "A escola nos aproximou, de fato,"],
-[68.1, 71.2, "mas a vida nos tornou grandes amigas."],
-[71.8, 76.0, "Construímos uma amizade que ultrapassou os muros da escola."],
-[77.0, 80.4, "E eu quero levar isso para sempre comigo."],
-[81.1, 84.8, "E que a aposentadoria lhe traga novas experiências."],
-[85.0, 90.7, "Experiências, viagens, descanso e muitos motivos para sorrir."],
-[91.0, 96.3, "Você merece viver intensamente cada momento deste novo ciclo."],
-[96.8, 100.1, "E nada de despedidas, nada."],
-[100.4, 104.1, "Não quero me despedir de você, quero ter muitos encontros contigo."],
-[105.2, 109.8, "Ainda temos muitos shows para assistir, muitos lugares para conhecer,"],
-[110.4, 113.2, "muitas histórias para compartilhar."],
-[113.5, 114.9, "Amo você."],
-[115.0, 116.6, "Minha amiga, de coração."],
-[116.7, 122.4, "E que você seja infinitamente feliz nessa nova etapa da sua vida."],
-[123.1, 125.2, "Parabéns. Seja feliz."],
-[125.3, 126.8, "Te amo, viu?"]
+[
+1.3,
+4.3,
+"E aí, Amelzinha, tudo bem?"
+],
+[
+5.6,
+9.3,
+"Saudades, amiga. Nem tanto assim, a gente se viu esses dias, né?"
+],
+[
+10.2,
+15.7,
+"Mas fiquei muito feliz pelo convite de vir aqui te deixar uma mensagem,"
+],
+[
+15.8,
+16.9,
+"minha querida amiga."
+],
+[
+17.6,
+22.1,
+"Neste momento muito especial, que você vai iniciar um novo ciclo,"
+],
+[
+22.2,
+24.9,
+"um novo capítulo na sua vida,"
+],
+[
+25.0,
+30.0,
+"e que você seja muito feliz por essa conquista, né?"
+],
+[
+30.1,
+33.9,
+"E eu sinto muita saudade da nossa rotina que nós tínhamos."
+],
+[
+34.9,
+39.3,
+"Como esquecer que foi no nosso trabalho, a nossa parceria,"
+],
+[
+39.4,
+43.1,
+"as nossas caronas diárias, a caminho da escola,"
+],
+[
+43.2,
+46.7,
+"as inúmeras confidências que realizávamos,"
+],
+[
+46.8,
+51.4,
+"os nossos desabafos, as gargalhadas e os conselhos."
+],
+[
+51.5,
+54.5,
+"Por que esquecer? Jamais, né?"
+],
+[
+55.0,
+59.3,
+"E o que dizer dos nossos shows, passeios,"
+],
+[
+59.4,
+63.6,
+"tantas aventuras que tornaram a nossa amizade ainda mais especial."
+],
+[
+64.7,
+68.0,
+"A escola nos aproximou, de fato,"
+],
+[
+68.1,
+71.2,
+"mas a vida nos tornou grandes amigas."
+],
+[
+71.8,
+76.0,
+"Construímos uma amizade que ultrapassou os muros da escola."
+],
+[
+77.0,
+80.4,
+"E eu quero levar isso para sempre comigo."
+],
+[
+81.0,
+84.3,
+"E nada de despedidas, nada."
+],
+[
+84.6,
+88.3,
+"Não quero me despedir de você, quero ter muitos encontros contigo."
+],
+[
+89.4,
+94.0,
+"Ainda temos muitos shows para assistir, muitos lugares para conhecer,"
+],
+[
+94.6,
+97.4,
+"muitas histórias para compartilhar."
+],
+[
+97.7,
+99.1,
+"Amo você."
+],
+[
+99.2,
+100.7,
+"Minha amiga, de coração."
+],
+[
+101.09,
+103.19,
+"Parabéns. Seja feliz."
+],
+[
+103.29,
+104.79,
+"Te amo, viu?"
+]
 ]
